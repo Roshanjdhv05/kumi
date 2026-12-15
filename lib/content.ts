@@ -1,0 +1,36 @@
+export const features: [string, string][] = [
+["Floating groups","Apps, files, folders, mixed items and music in resizable, lockable, hideable groups. Nest them, sort them, favorite them, drag and drop."],
+["Dock-style magnification","Icons grow as you hover. Tune color themes, tint, transparency, blur, reflections, glow, shine and optional snow globes."],
+["Edge panels","Dock panels to monitor edges with optional auto-hide and multi-monitor-aware layouts."],
+["Desktop profiles","Switch between work and personal setups, and back up or restore layouts locally."],
+["Widgets","Flip Clock, Morph Clock and Living Forest, right on your desktop."],
+["Music groups","Group music and use compatible now-playing controls. Controls depend on Windows media-session support."],
+["Recent items (optional)","Surface recent items using Windows' Recent list and newly visible app windows. Off unless you enable it."],
+["Auto-organization rules (optional)","Rules add or update references in groups. They never move your original files."],
+];
+export const faqs: [string, string][] = [
+["What is KUMI?","KUMI is a Windows desktop app that organizes and personalizes your desktop with floating groups and a local search engine. Your Desktop. Your Space."],
+["What are Desktop Groups?","Customizable floating groups on your desktop that hold references to your apps, files and folders. You can move, resize, lock, hide and restyle them, and nest groups."],
+["Can I organize applications, files and folders together?","Yes. A group can hold apps, files, folders or a mix of them."],
+["Does KUMI move my files?","Not normally. Groups store references to local paths, so adding an item to a group does not move or copy the original. Auto-organization rules add or update references only."],
+["What is Universal Search?","A search engine for your own Windows computer. It finds apps, folders, images, videos and documents from one place, with filters, details and result actions. It does not search the internet."],
+["What types of files can Universal Search find?","Apps, folders, images, videos, documents and downloads, with category filters. Exact file-type coverage: [TO BE CONFIRMED BY OWNER]."],
+["Does Universal Search search file contents?","No. The index covers names and file metadata, not document contents."],
+["Does KUMI require an account?","No. No account and no cloud sync are implemented. If you choose a web search, your query goes to DuckDuckGo through your default browser."],
+["Are wallpaper effects included?","Yes: Depth Wallpapers with Mouse Reveal, Scratch Reveal and Water Ripple Reveal, plus image and video import. Results depend on your Windows setup and hardware."],
+["Does KUMI support multiple monitors?","Edge panels and layouts are multi-monitor-aware. Behavior on unusual display setups may vary."],
+["Where is my local data stored?","On your PC, in KUMI's Windows application-data location: settings, layouts, search index and backups."],
+["Where can I get KUMI?","Download link: [PLACEHOLDER, to be added by the owner]. Platform: Windows. Support: [CONTACT EMAIL]. Privacy policy: /privacy."],
+];
+export const policy: { id: string; h: string; p: string[] }[] = [
+{id:"scope",h:"Scope and who we are",p:["This policy covers two things: the KUMI website and the KUMI Windows desktop application. They handle information differently.","Responsible party: [OWNER / LEGAL ENTITY]. Contact: [CONTACT EMAIL]. Effective date: [EFFECTIVE DATE]."]},
+{id:"website",h:"The KUMI website",p:["This website has no database, accounts, backend or contact form, and we have not added analytics, advertising pixels or tracking.","Our hosting provider or CDN may still create routine server logs (such as IP address and request details) and may set cookies. [OWNER: verify hosting/CDN logs, cookies, analytics, forms and third-party services before publication, and update this section.]"]},
+{id:"app-data",h:"Data the desktop app uses",p:["KUMI works with these categories of information on your PC: file names and paths, file metadata and folder structure, app names, desktop layout and appearance settings, wallpaper images you choose, search terms and favorites, Living Forest progress and settings, and backup configurations.","This data is stored locally in KUMI's Windows application-data location. There is no KUMI account and no cloud-sync service."]},
+{id:"search",h:"Local search index",p:["The local index contains names and file metadata. KUMI does not read the contents of your documents to build it."]},
+{id:"recent",h:"Optional Recent Items",p:["When you enable Recent Items, KUMI may use Windows' Recent list and record newly visible application windows. Windows does not expose every file access, so KUMI cannot see everything you open. KUMI does not install a global file-monitor driver."]},
+{id:"third",h:"Third-party services",p:["If you choose to search the web, your query is sent to DuckDuckGo through your default browser. That is subject to DuckDuckGo's and your browser's own policies."]},
+{id:"choices",h:"Your choices and control",p:["Optional features such as Recent Items can be turned on or off in the app. Your data stays on your PC, so you control the files KUMI stores there. [OWNER: document verified reset/deletion options and any retention details.]"]},
+{id:"children",h:"Children",p:["[OWNER / LEGAL ENTITY: add the policy on children's use after review.]"]},
+{id:"changes",h:"Changes to this policy",p:["We may update this policy. The last-updated date at the top of this page shows the current version."]},
+{id:"contact",h:"Contact",p:["Questions: [CONTACT EMAIL]."]},
+];
